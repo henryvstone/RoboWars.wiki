@@ -1,3 +1,7 @@
 ##Todo:
-* Fix issue of translation being relative to object.
-* Make translation affect assemblies instead of parts.
+* Rotation is not centered around the center of assembly mass.
+* Allow multiple connections within a single body.
+* Different types of hinges for wheels etc.
+* More parts.
+* UI system for controlling assemblies.
+* some method of breaking apart connections.
